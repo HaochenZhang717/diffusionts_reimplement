@@ -6,8 +6,8 @@ from torch import nn
 from einops import reduce
 from tqdm.auto import tqdm
 from functools import partial
-from Models.interpretable_diffusion.transformer import Transformer
-from Models.interpretable_diffusion.model_utils import default, identity, extract
+from models.interpretable_diffusion.transformer import Transformer
+from models.interpretable_diffusion.model_utils import default, identity, extract
 
 
 # gaussian diffusion trainer class

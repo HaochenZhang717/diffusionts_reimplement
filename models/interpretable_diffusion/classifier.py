@@ -3,7 +3,7 @@ import torch
 import torch.nn.functional as F
 
 from torch import nn
-from Models.interpretable_diffusion.model_utils import LearnablePositionalEncoding, Conv_MLP,\
+from models.interpretable_diffusion.model_utils import LearnablePositionalEncoding, Conv_MLP,\
                                                        AdaLayerNorm, GELU2
 
 
